@@ -1,0 +1,517 @@
+:root {
+    /* Typography */
+    --font-primary: 'Hero New', sans-serif;
+
+
+
+    /* Colors  */
+    --primary-color: #240D4B;
+    --secondary-color: #AEE9B6;
+    --text-color: #232323;
+    --text-secondary: #89D991;
+    --bg-color: #ffffff;
+
+}
+
+
+
+
+/* ======== CSS Reset & Normalize ======== */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    font-family: var(--font-primary);
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul,
+ol {
+    list-style: none;
+    padding: 0;
+}
+
+h1 {
+    font-size: 6.6rem;
+    font-family: var(--font-primary);
+    font-weight: 800;
+}
+
+h2 {
+    font-size: 54px;
+    font-family: var(--font-primary);
+    font-weight: 900;
+    line-height: 65px;
+    color: var(--primary-color);
+}
+
+
+
+/* ======== Utilties ======== */
+
+.color-secondary {
+    color: var(--text-secondary);
+}
+
+.font-14 {
+    font-size: 14px;
+}
+
+.pl-52 {
+    padding-left: 52px;
+}
+
+.sub-head {
+    font-size: 20px;
+}
+
+.btn {
+    padding: 10px 25px;
+    border-radius: 11px;
+    border: 1px solid #fff;
+    font-weight: 800;
+    font-size: 14px;
+    height: 42px;
+}
+
+.btn.primary {
+    background-color: var(--primary-color);
+    color: #032727;
+}
+
+.btn.secondary.bordered {
+    border: 5px solid var(--primary-color);
+    color: #032727;
+    background-color: transparent;
+    line-height: 14px;
+}
+
+.btn.secondary {
+    background-color: var(--secondary-color);
+    color: #032727;
+}
+
+.btn.secondary.bordered {
+    border: 5px solid var(--secondary-color);
+    color: #032727;
+    background-color: transparent;
+    line-height: 14px;
+}
+
+
+
+
+/* ======== Hero ======== */
+
+header.scrolled {
+    background-color: var(--primary-color) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.hero-section {
+    background-color: #240D4B;
+    /* height: 100vh; */
+    background-image: url('../assets/images/hero-right.png');
+    width: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right;
+}
+
+.hero-section .row {
+    padding-top: 160px;
+}
+
+.hero-subtitle {
+    font-size: 35px;
+    font-weight: 800;
+    color: var(--secondary-color);
+}
+
+.hero-desc {
+    margin: 2.8rem 0 1rem 0;
+    max-width: 525px;
+    color: #fff;
+    font-size: 14px;
+}
+
+
+
+
+.text-slider {
+    margin-top: 8rem;
+}
+
+
+
+/* ======== Get Website ======== */
+.get-web .wrapper {
+    padding: 90px 60px 60px 60px;
+    background-color: #F5F5F5;
+    border-radius: 67px 0 0 67px;
+    height: 700px;
+}
+
+.col.left {
+    max-width: 42%;
+}
+
+.get-web .left .wrapper {
+    background-color: var(--secondary-color);
+    border-radius: 0 67px 67px 0 !important;
+    /* background-image: url(../assets/images/get-web-sec.png); */
+    overflow: visible;
+    position: relative;
+    padding: 0;
+
+}
+
+.get-web .left .wrapper img {
+    position: absolute;
+    bottom: -100px;
+    right: -58px;
+    width: 754px;
+    z-index: 2;
+    max-width: max-content;
+}
+
+
+
+.get-web .steps li {
+    margin-bottom: 40px;
+}
+
+.get-web .icon-circle {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    display: flex;
+    background: var(--text-secondary);
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+.get-web .icon-circle {
+    position: relative;
+}
+
+.get-web .icon-circle:after {
+    content: '';
+    position: absolute;
+    width: 2px;
+    height: 25px;
+    bottom: -32px;
+    background-color: #000;
+}
+
+.get-web .icon-circle img {
+    width: 30px;
+}
+
+.get-web .text p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.get-web .cta {
+    margin-left: 98px;
+    position: relative;
+}
+
+.get-web .cta:before {
+    content: '';
+    position: absolute;
+    height: 1px;
+    background: black;
+    width: 60px;
+    right: 101%;
+    top: 14px;
+}
+
+
+/* About Section   */
+
+section.about {
+    background-image: url(../assets/images/about-bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 800px;
+}
+
+section.about .row {
+    padding: 90px 0;
+}
+
+section.about .wrapper {
+    padding: 90px 80px 80px;
+    border-radius: 42px;
+    background-color: #fff;
+}
+
+
+/* Giving Back Section   */
+
+.giving-back .card-wrapper h4,
+.our-websites .card-wrapper h4 {
+    font-size: 20px;
+    font-family: var(--font-primary);
+    font-weight: 800;
+    margin: 20px 0 10px 0;
+}
+
+
+/* Our Clients Section   */
+
+.our-clients .card-wrapper {
+    background-color: var(--primary-color);
+    padding: 60px 40px;
+    border-radius: 38px;
+}
+
+.our-clients .card-wrapper img {
+    width: 145px;
+    margin-bottom: 20px;
+}
+
+
+
+.social-media .icons-group img {
+    width: 55px;
+}
+
+
+
+/* Our Founder Section   */
+section.our-founder {
+    background-color: var(--primary-color);
+    padding: 180px 0;
+}
+
+.our-founder .steps li {
+    background-color: var(--primary-color);
+    box-shadow: 0px 0px 49.5px 0px #00000096;
+    border-radius: 20px;
+    padding: 20px 50px;
+    position: relative;
+    left: 0;
+    width: 100vw;
+    margin-left: 0;
+    margin-right: calc(-50vw + 50%);
+}
+
+.our-founder .steps {
+    margin-bottom: 160px;
+}
+
+.our-founder .steps li:not(:last-child) {
+    margin-bottom: 30px;
+}
+
+.our-founder .steps li h2 {
+    color: var(--secondary-color);
+}
+
+.our-founder .steps li img {
+    width: 100px;
+}
+
+.founder-message {
+    background-image: url(../assets/images/founder-bg.png);
+    /* height: 100vh; */
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 20px;
+    background-color: #fff;
+    padding: 60px 160px 40px 160px;
+}
+
+.founder-badge {
+    background-color: var(--secondary-color);
+    border-radius: 9px;
+}
+
+
+
+/* Footer Section   */
+
+ 
+.footer-upper {
+    padding: 90px 0;
+    background-color: #012221;
+}
+
+.footer-lower {
+    background-color: #011010;
+}
+
+footer h2 {
+    color: var(--secondary-color);
+}
+
+footer .form-control {
+    border-radius: 6px;
+    border: 2px solid var(--secondary-color);
+    background-color: transparent;
+}
+
+footer .form-wrapper {
+    padding: 50px 0 50px 50px;
+    border: 11px solid #AEE9B6;
+    border-radius: 67px 0 0 67px;
+    position: relative;
+    border-right: none;
+}
+
+.form-wrapper::after,
+.form-wrapper::before {
+    content: '';
+    position: absolute;
+    height: 11px;
+    background: #AEE9B6;
+    width: 100vw;
+    top: -11px;
+    left: 20%;
+}
+
+.form-wrapper::before {
+    bottom: -11px !important;
+    top: auto !important;
+}
+
+footer .row.first {
+    padding-bottom: 60px;
+}
+
+.swiper-button-prev:after,
+.swiper-button-next:after {
+    display: none;
+}
+
+.swiper-button-next {
+    right: -90px !important;
+}
+
+.custom-next,
+.custom-prev {
+    width: 35px;
+}
+
+@media (min-width: 1400px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl,
+    .container-xxl {
+        max-width: 1390px;
+    }
+}
+
+
+@media screen and (min-width: 1200px) {
+    section {
+        margin-bottom: 80px;
+    }
+
+    .get-web {
+        margin: 160px 0;
+    }
+}
+
+@media screen and (max-width: 430px) {
+    html, body {
+        overflow-x: hidden;
+    }
+    .hero-section .row {
+        padding-top: 400px;
+    }
+
+     section {
+        margin-bottom: 40px;
+    }
+
+    .hero-section h1 {
+        font-size: 3.6rem
+    }
+
+    .hero-section {
+        background-position: top;
+    }
+
+    .navbar-nav {
+        background-color: var(--primary-color);
+    }
+
+    h2 {
+    font-size: 34px;
+    line-height: 1.2;
+    }
+
+    .get-web {
+        margin-top: 120px;
+    }
+
+    .get-web .wrapper {
+        padding: 0 20px !important;
+    }
+
+    section.about .wrapper {
+        padding: 30px !important;
+    }
+    .our-founder .steps li img {
+    margin: 10px 0 !important;
+    width: 100px !important;
+    }
+    
+    .founder-message {
+        background-image: none;
+        padding: 30px 15px;
+    }
+
+    .pl-52 {
+        padding: 0;
+    }
+
+    .giving-back {
+        padding: 30px 15px;
+    }
+}
